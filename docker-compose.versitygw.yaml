@@ -17,11 +17,11 @@ services:
 
   versitygw:
     container_name: ddev-${DDEV_SITENAME}-versitygw
-    image: ${VERSITYGW_DOCKER_IMAGE:-ghcr.io/versity/versitygw:v1.9.0}-${DDEV_SITENAME}-built
+    image: ${VERSITYGW_DOCKER_IMAGE:-ghcr.io/versity/versitygw:v1.12.0}-${DDEV_SITENAME}-built
     build:
       context: versitygw
       args:
-        BASE_IMAGE: ${VERSITYGW_DOCKER_IMAGE:-ghcr.io/versity/versitygw:v1.9.0}
+        BASE_IMAGE: ${VERSITYGW_DOCKER_IMAGE:-ghcr.io/versity/versitygw:v1.12.0}
     hostname: versitygw
     labels:
       com.ddev.site-name: ${DDEV_SITENAME}
